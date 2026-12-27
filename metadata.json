@@ -1,0 +1,6 @@
+{
+  "name": "FarmTwin AI — Agricultural Decision Simulator",
+  "description": "Comprehensive agricultural decision simulator with what-if forecasting, crop recommendations, adaptive mid-season recovery, robust strategy optimization, and multi-language support (English, Telugu, Hindi, Tamil).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
